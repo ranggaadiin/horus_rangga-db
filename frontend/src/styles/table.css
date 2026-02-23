@@ -1,0 +1,55 @@
+.table-wrapper {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  overflow: hidden;
+  overflow-x: auto;
+  background-color: #ffffff;
+}
+
+.table-empty {
+  padding: 48px;
+  text-align: center;
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+/* ---- Table element ---- */
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+/* ---- Head ---- */
+.user-table thead tr {
+  background-color: #f9fafb;
+}
+
+.user-table th {
+  padding: 11px 16px;
+  text-align: left;
+  font-size: 11px;
+  font-weight: 700;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  border-bottom: 1px solid #e5e7eb;
+  white-space: nowrap;
+}
+
+/* ---- Body ---- */
+.user-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #f3f4f6;
+  color: #111827;
+}
+
+.user-table tbody tr:last-child td { border-bottom: none; }
+.user-table tbody tr { transition: background-color 0.1s; }
+.user-table tbody tr:hover { background-color: #f9fafb; }
+
+/* ---- Variants cell ---- */
+.cell-id       { color: #9ca3af; font-size: 13px; }
+.cell-username { font-weight: 600; color: #2563eb; }
+.cell-email    { color: #6b7280; font-size: 13px; }
+.cell-actions  { display: flex; gap: 6px; }

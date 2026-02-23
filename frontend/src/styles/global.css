@@ -1,0 +1,114 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #f3f4f6;
+  color: #111827;
+  min-height: 100vh;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Input */
+input {
+  width: 100%;
+  padding: 9px 13px;
+  border: 1.5px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: inherit;
+  background: #ffffff;
+  color: #111827;
+  outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+input.input-error {
+  border-color: #ef4444;
+}
+
+input::placeholder {
+  color: #9ca3af;
+}
+
+/* Button */
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  padding: 9px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: inherit;
+  transition: opacity 0.15s, transform 0.1s;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+button:hover:not(:disabled) { opacity: 0.85; }
+button:active:not(:disabled) { transform: scale(0.98); }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.btn-primary   { background-color: #2563eb; color: #ffffff; }
+.btn-secondary { background-color: #f3f4f6; color: #374151; border: 1px solid #d1d5db; }
+.btn-danger    { background-color: #fee2e2; color: #dc2626; border: 1px solid #fca5a5; }
+.btn-sm        { padding: 5px 12px; font-size: 12px; }
+
+/* Alert */
+.alert {
+  padding: 9px 13px;
+  border-radius: 6px;
+  font-size: 13px;
+  margin: 8px 0;
+  border: 1px solid transparent;
+}
+
+.alert-error   { background-color: #fef2f2; color: #dc2626; border-color: #fca5a5; }
+.alert-success { background-color: #f0fdf4; color: #16a34a; border-color: #86efac; }
+
+/* Form group */
+.form-group { margin-bottom: 16px; }
+
+.form-group label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 6px;
+}
+
+.field-error {
+  display: block;
+  color: #ef4444;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+/* Skeleton shimmer */
+@keyframes shimmer {
+  0%   { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+.skeleton {
+  height: 14px;
+  border-radius: 4px;
+  background: linear-gradient(
+    90deg,
+    #f3f4f6 25%,
+    #e5e7eb 50%,
+    #f3f4f6 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite;
+}

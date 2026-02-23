@@ -1,0 +1,16 @@
+.searchbar-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.searchbar-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #374151;
+  white-space: nowrap;
+}
+
+.searchbar-input {
+  width: 220px !important;  /* override width: 100% dari global */
+}

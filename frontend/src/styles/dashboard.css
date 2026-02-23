@@ -1,0 +1,56 @@
+/* ---- Header ---- */
+.dash-header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 14px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.dash-header-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #111827;
+  letter-spacing: 1px;
+}
+
+.dash-header-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.dash-greeting {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.dash-greeting b { color: #111827; }
+
+/* ---- Body ---- */
+.dash-body {
+  max-width: 960px;
+  margin: 28px auto;
+  padding: 0 24px;
+}
+
+/* ---- Toolbar: baris search ---- */
+.dash-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+/* ---- Info jumlah hasil ---- */
+.dash-count {
+  font-size: 12px;
+  color: #9ca3af;
+  margin-top: 10px;
+  text-align: right;
+}
